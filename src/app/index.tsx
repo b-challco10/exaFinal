@@ -12,7 +12,6 @@ const Index = () => {
     </ScrollView>
   );
 };
-
 export default Index;
 const styles = StyleSheet.create({
   container: {
