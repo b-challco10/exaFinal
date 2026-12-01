@@ -19,11 +19,10 @@ const Encabezado = () => {
 export default Encabezado;
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
     backgroundColor: "#fff",
   },
   encabezado: {
-    height: 65,
+    height: 60,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
@@ -32,23 +31,23 @@ const styles = StyleSheet.create({
   },
   salir: {
     position: "absolute",
-    left: 30,
+    left: 25,
     backgroundColor: "#B45CE0",
     color: "#fff",
-    fontSize: 30,
+    fontSize: 28,
     width: 27,
     height: 27,
     textAlign: "center",
     lineHeight: 25,
   },
   titulo: {
-    fontSize: 25,
+    fontSize: 23,
     fontWeight: "bold",
     color: "#000",
   },
   image: {
     width: "100%",
-    height: 330,
-    marginTop: 35,
+    height: 210,
+    marginTop: 15,
   },
 });
